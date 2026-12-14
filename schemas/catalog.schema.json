@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/schemas/catalog.schema.json",
+  "title": "RoboLacyTech distribution catalog",
+  "description": "Central index of every product distributed through RoboLacyTech/software-distribution. Clients read this file first, then each product's manifest.",
+  "type": "object",
+  "required": ["schemaVersion", "publisher", "products"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": {
+      "description": "Major version of the catalog and manifest format. Incremented only for breaking changes.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "publisher": { "type": "string" },
+    "homepage": { "type": "string", "format": "uri" },
+    "products": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/product" }
+    }
+  },
+  "$defs": {
+    "product": {
+      "type": "object",
+      "required": ["id", "name", "type", "summary", "manifest"],
+      "properties": {
+        "id": {
+          "description": "Unique, permanent product identifier. Lowercase kebab-case. Also used as the release tag prefix and the folder name.",
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "name": { "type": "string" },
+        "type": {
+          "description": "application: end-user program (applications/). tool: command-line tool or utility (tools/). library: library for developers (tools/).",
+          "enum": ["application", "tool", "library"]
+        },
+        "summary": { "description": "One-line description.", "type": "string" },
+        "manifest": {
+          "description": "Path of the product manifest, relative to the repository root.",
+          "type": "string",
+          "pattern": "^(applications|tools)/[a-z0-9-]+/manifest\\.json$"
+        },
+        "icon": {
+          "description": "Absolute URL of a square PNG icon.",
+          "type": "string",
+          "format": "uri"
+        },
+        "homepage": { "type": "string", "format": "uri" },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "status": {
+          "description": "active: shown normally. hidden: not listed by clients. deprecated: listed but marked as no longer maintained.",
+          "enum": ["active", "hidden", "deprecated"],
+          "default": "active"
+        }
+      }
+    }
+  }
+}

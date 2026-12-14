@@ -1,0 +1,14 @@
+{
+  "$schema": "../../schemas/manifest.schema.json",
+  "schemaVersion": 1,
+  "id": "robolacytech-arduino",
+  "name": "RoboLacyTech Arduino Library",
+  "type": "library",
+  "description": "Arduino library that links microcontrollers with RoboLacyTech software through named variables over a lightweight serial protocol.",
+  "publisher": "RoboLacyTech",
+  "homepage": "https://robolacytech.com/",
+  "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech.png",
+  "framework": "arduino",
+  "latest": null,
+  "releases": []
+}

@@ -1,0 +1,17 @@
+# Binaries are published as GitHub Release assets, never committed.
+*.exe
+*.msi
+*.deb
+*.rpm
+*.AppImage
+*.zip
+*.tar.gz
+*.7z
+*.dll
+*.so
+
+# OS / editor files
+Thumbs.db
+.DS_Store
+.vs/
+.vscode/

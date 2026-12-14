@@ -1,0 +1,30 @@
+{
+  "$schema": "./schemas/catalog.schema.json",
+  "schemaVersion": 1,
+  "publisher": "RoboLacyTech",
+  "homepage": "https://robolacytech.com/",
+  "products": [
+    {
+      "id": "robolacytech-cli",
+      "name": "RoboLacyTech CLI",
+      "type": "tool",
+      "summary": "Unified command-line interface for controlling and automating RoboLacyTech software through AI agents, scripts, and external tools.",
+      "manifest": "tools/robolacytech-cli/manifest.json",
+      "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech.png",
+      "homepage": "https://robolacytech.com/",
+      "tags": ["cli", "automation", "ai-agents"],
+      "status": "active"
+    },
+    {
+      "id": "robolacytech-arduino",
+      "name": "RoboLacyTech Arduino Library",
+      "type": "library",
+      "summary": "Lightweight named-variable link between RoboLacyTech software and microcontrollers.",
+      "manifest": "tools/robolacytech-arduino/manifest.json",
+      "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech.png",
+      "homepage": "https://robolacytech.com/",
+      "tags": ["arduino", "library", "communication"],
+      "status": "active"
+    }
+  ]
+}

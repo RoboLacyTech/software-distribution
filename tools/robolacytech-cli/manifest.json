@@ -1,0 +1,42 @@
+{
+  "$schema": "../../schemas/manifest.schema.json",
+  "schemaVersion": 1,
+  "id": "robolacytech-cli",
+  "name": "RoboLacyTech CLI",
+  "type": "tool",
+  "description": "Unified command-line interface for controlling and automating RoboLacyTech software through AI agents, scripts, and external tools. Installed as the robolacytech command, it currently controls ProtoCode and is designed to integrate the other programs of the RoboLacyTech ecosystem progressively. Every command returns JSON.",
+  "publisher": "RoboLacyTech",
+  "homepage": "https://robolacytech.com/",
+  "documentation": "https://robolacytech.com/docs/protocode/guide/automation/",
+  "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech.png",
+  "latest": "1.1.0",
+  "releases": [
+    {
+      "version": "1.1.0",
+      "tag": "robolacytech-cli-v1.1.0",
+      "date": "2026-12-11",
+      "channel": "stable",
+      "notes": "https://github.com/RoboLacyTech/software-distribution/releases/tag/robolacytech-cli-v1.1.0",
+      "packages": [
+        {
+          "platform": "windows",
+          "architecture": "x64",
+          "packageType": "zip",
+          "fileName": "robolacytech-cli-1.1.0-windows-x64.zip",
+          "url": "https://github.com/RoboLacyTech/software-distribution/releases/download/robolacytech-cli-v1.1.0/robolacytech-cli-1.1.0-windows-x64.zip",
+          "size": 32281173,
+          "sha256": "e7787cf5fe24a50b3cb0d8d570a0a22bb4c6a05dc2b1beb6c934e7d274ded1b2"
+        },
+        {
+          "platform": "linux",
+          "architecture": "x64",
+          "packageType": "zip",
+          "fileName": "robolacytech-cli-1.1.0-linux-x64.zip",
+          "url": "https://github.com/RoboLacyTech/software-distribution/releases/download/robolacytech-cli-v1.1.0/robolacytech-cli-1.1.0-linux-x64.zip",
+          "size": 24158014,
+          "sha256": "061f29e7e9ebfb722362cba799382e924ba7bf093ce56fe2e0e306516c484f1b"
+        }
+      ]
+    }
+  ]
+}

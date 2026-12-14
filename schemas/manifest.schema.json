@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/schemas/manifest.schema.json",
+  "title": "RoboLacyTech product manifest",
+  "description": "Describes one product and every published release of it. Downloadable files live in GitHub Releases; this file only points to them.",
+  "type": "object",
+  "required": ["schemaVersion", "id", "name", "type", "description", "publisher", "latest", "releases"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer", "minimum": 1 },
+    "id": {
+      "description": "Must match the catalog entry and the folder name.",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": { "type": "string" },
+    "type": { "enum": ["application", "tool", "library"] },
+    "description": { "type": "string" },
+    "publisher": { "type": "string" },
+    "homepage": { "type": "string", "format": "uri" },
+    "documentation": { "type": "string", "format": "uri" },
+    "icon": { "type": "string", "format": "uri" },
+    "license": { "description": "SPDX identifier or license name, when known.", "type": "string" },
+    "framework": {
+      "description": "Target framework for libraries, e.g. arduino.",
+      "type": "string"
+    },
+    "latest": {
+      "description": "Version of the newest stable release, or null while nothing has been published.",
+      "type": ["string", "null"]
+    },
+    "releases": {
+      "description": "Published releases, newest first.",
+      "type": "array",
+      "items": { "$ref": "#/$defs/release" }
+    }
+  },
+  "$defs": {
+    "semver": {
+      "type": "string",
+      "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(-[0-9A-Za-z.-]+)?$"
+    },
+    "release": {
+      "type": "object",
+      "required": ["version", "tag", "date", "channel", "packages"],
+      "properties": {
+        "version": { "$ref": "#/$defs/semver" },
+        "tag": {
+          "description": "Git tag of the GitHub Release: <id>-v<version>.",
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*-v(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(-[0-9A-Za-z.-]+)?$"
+        },
+        "date": { "description": "Publication date, YYYY-MM-DD.", "type": "string", "format": "date" },
+        "channel": { "enum": ["stable", "beta"] },
+        "notes": { "description": "URL of the release notes (usually the GitHub Release page).", "type": "string", "format": "uri" },
+        "minimumHubVersion": { "description": "Oldest RoboLacyTech Hub able to install this release, if it matters.", "$ref": "#/$defs/semver" },
+        "packages": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/package" }
+        }
+      }
+    },
+    "package": {
+      "type": "object",
+      "required": ["platform", "architecture", "packageType", "fileName", "url", "size", "sha256"],
+      "properties": {
+        "platform": { "enum": ["windows", "linux", "macos", "any"] },
+        "architecture": { "enum": ["x64", "x86", "arm64", "any"] },
+        "packageType": {
+          "description": "exe: Windows installer. msi: Windows Installer package. deb: Debian/Ubuntu package. zip / tar.gz: archive to extract (portable tools, libraries).",
+          "enum": ["exe", "msi", "deb", "zip", "tar.gz"]
+        },
+        "fileName": { "type": "string" },
+        "url": {
+          "description": "Direct download URL of the GitHub Release asset.",
+          "type": "string",
+          "pattern": "^https://github\\.com/RoboLacyTech/software-distribution/releases/download/"
+        },
+        "size": { "description": "File size in bytes.", "type": "integer", "minimum": 1 },
+        "sha256": { "description": "Lowercase hexadecimal SHA-256 of the file.", "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "installArguments": { "description": "Optional silent-install arguments for exe/msi installers.", "type": "string" }
+      }
+    }
+  }
+}
