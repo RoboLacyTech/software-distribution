@@ -45,9 +45,39 @@
     "vi": "Thư viện Arduino kết nối vi điều khiển với phần mềm RoboLacyTech bằng các biến có tên qua giao thức nối tiếp nhẹ.",
     "id": "Pustaka Arduino yang menghubungkan mikrokontroler dengan perangkat lunak RoboLacyTech melalui variabel bernama di atas protokol serial ringan."
   },
-  "comingSoon": true,
   "accent": "#22C5B6",
   "banner": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/software/robolacytech-arduino.jpg",
-  "latest": null,
-  "releases": []
+  "latest": "0.1.0",
+  "releases": [
+    {
+      "version": "0.1.0",
+      "tag": "robolacytech-arduino-v0.1.0",
+      "date": "2027-01-01",
+      "channel": "stable",
+      "notes": "https://github.com/RoboLacyTech/software-distribution/releases/tag/robolacytech-arduino-v0.1.0",
+      "highlights": {
+        "en": [
+          "Named variables between RoboLacyTech software and the board",
+          "Reliable events, priorities and batching with static buffers",
+          "Optional Robot, IO and PLC modules"
+        ],
+        "es": [
+          "Variables con nombre entre los programas de RoboLacyTech y la placa",
+          "Eventos fiables, prioridades y envío agrupado con memoria estática",
+          "Módulos opcionales Robot, IO y PLC"
+        ]
+      },
+      "packages": [
+        {
+          "platform": "any",
+          "architecture": "any",
+          "packageType": "zip",
+          "fileName": "robolacytech-arduino-0.1.0.zip",
+          "url": "https://github.com/RoboLacyTech/software-distribution/releases/download/robolacytech-arduino-v0.1.0/robolacytech-arduino-0.1.0.zip",
+          "size": 34102,
+          "sha256": "b3317ca47df46bc4be7d7dd8a24f421dedc9b17e9cbd3d5b579c01c5eb3f5306"
+        }
+      ]
+    }
+  ]
 }

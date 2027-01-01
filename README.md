@@ -104,7 +104,7 @@ Desktop programs for Windows 10 and Windows 11 (64-bit).
       <h3>RoboLacyTech Arduino Library</h3>
       <p>Connect your Arduino boards to RoboLacyTech software through named variables over a serial connection.</p>
       <p>
-        Documentation and download: <i>coming soon</i>
+        <b>Download 0.1.0:</b> <a href="https://github.com/RoboLacyTech/software-distribution/releases/download/robolacytech-arduino-v0.1.0/robolacytech-arduino-0.1.0.zip"><b>Arduino library (.zip)</b></a> · <a href="https://github.com/RoboLacyTech/software-distribution/releases/tag/robolacytech-arduino-v0.1.0">Release notes</a>
       </p>
     </td>
   </tr>
