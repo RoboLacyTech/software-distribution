@@ -1,0 +1,99 @@
+{
+  "$schema": "../../schemas/manifest.schema.json",
+  "schemaVersion": 1,
+  "id": "protocode",
+  "name": "ProtoCode",
+  "type": "application",
+  "description": "Write Ladder, FBD, Grafcet/SFC or Structured Text, compile it and watch your program run live on a built-in virtual PLC. Includes 150+ standard blocks, watch and force tables, example templates and PLC Link to control IndustryLab machines.",
+  "publisher": "RoboLacyTech",
+  "homepage": "https://robolacytech.com/software/protocode/",
+  "documentation": "https://robolacytech.com/docs/protocode/",
+  "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/protocode.png",
+  "localizedSummary": {
+    "en": "Program, test and simulate PLCs in all four IEC 61131-3 languages.",
+    "es": "Programa, prueba y simula PLC con los cuatro lenguajes IEC 61131-3.",
+    "zh-CN": "使用 IEC 61131-3 的全部四种语言对 PLC 进行编程、测试和仿真。",
+    "zh-TW": "使用 IEC 61131-3 的全部四種語言對 PLC 進行程式設計、測試和模擬。",
+    "pt-BR": "Programe, teste e simule PLCs nas quatro linguagens da IEC 61131-3.",
+    "fr": "Programmez, testez et simulez des automates dans les quatre langages de la norme IEC 61131-3.",
+    "de": "SPS in allen vier Sprachen der IEC 61131-3 programmieren, testen und simulieren.",
+    "it": "Programma, prova e simula PLC nei quattro linguaggi IEC 61131-3.",
+    "nl": "Programmeer, test en simuleer PLC’s in alle vier talen van IEC 61131-3.",
+    "pl": "Programuj, testuj i symuluj PLC we wszystkich czterech językach IEC 61131-3.",
+    "tr": "PLC’leri dört IEC 61131-3 dilinde programlayın, test edin ve simüle edin.",
+    "ru": "Программируйте, тестируйте и моделируйте ПЛК на всех четырёх языках IEC 61131-3.",
+    "ja": "IEC 61131-3 の 4 つの言語すべてで PLC をプログラム、テスト、シミュレーションします。",
+    "ko": "IEC 61131-3의 네 가지 언어로 PLC를 프로그래밍하고 테스트하고 시뮬레이션합니다.",
+    "vi": "Lập trình, kiểm tra và mô phỏng PLC bằng cả bốn ngôn ngữ IEC 61131-3.",
+    "id": "Program, uji, dan simulasikan PLC dalam keempat bahasa IEC 61131-3."
+  },
+  "localizedDescription": {
+    "en": "Write Ladder, FBD, Grafcet/SFC or Structured Text, compile it and watch your program run live on a built-in virtual PLC. Includes 150+ standard blocks, watch and force tables, example templates and PLC Link to control IndustryLab machines.",
+    "es": "Escribe en Ladder, FBD, Grafcet/SFC o texto estructurado, compila y observa tu programa funcionando en vivo en un PLC virtual integrado. Incluye más de 150 bloques estándar, tablas de observación y forzado, plantillas de ejemplo y PLC Link para controlar las máquinas de IndustryLab.",
+    "zh-CN": "使用 Ladder、FBD、Grafcet/SFC 或结构化文本编写并编译程序，在内置虚拟 PLC 上实时观察程序运行。包含 150 多个标准功能块、监视表和强制表、示例模板，以及用于控制 IndustryLab 机器的 PLC Link。",
+    "zh-TW": "使用 Ladder、FBD、Grafcet/SFC 或結構化文字編寫並編譯程式，在內建虛擬 PLC 上即時觀察程式執行。包含 150 多個標準功能塊、監看表和強制表、範例範本，以及用於控制 IndustryLab 機器的 PLC Link。",
+    "pt-BR": "Escreva em Ladder, FBD, Grafcet/SFC ou texto estruturado, compile e veja seu programa rodando ao vivo em um PLC virtual integrado. Inclui mais de 150 blocos padrão, tabelas de observação e forçamento, modelos de exemplo e o PLC Link para controlar as máquinas do IndustryLab.",
+    "fr": "Écrivez en Ladder, FBD, Grafcet/SFC ou texte structuré, compilez et regardez votre programme fonctionner en direct sur un automate virtuel intégré. Comprend plus de 150 blocs standard, des tables de visualisation et de forçage, des modèles d’exemple et PLC Link pour piloter les machines d’IndustryLab.",
+    "de": "Schreiben Sie in KOP, FUP, Grafcet/AS oder strukturiertem Text, kompilieren Sie und sehen Sie Ihr Programm live auf einer integrierten virtuellen SPS laufen. Mit über 150 Standardbausteinen, Beobachtungs- und Force-Tabellen, Beispielvorlagen und PLC Link zur Steuerung der IndustryLab-Maschinen.",
+    "it": "Scrivi in Ladder, FBD, Grafcet/SFC o testo strutturato, compila e guarda il tuo programma funzionare dal vivo su un PLC virtuale integrato. Include oltre 150 blocchi standard, tabelle di osservazione e forzatura, modelli di esempio e PLC Link per controllare le macchine di IndustryLab.",
+    "nl": "Schrijf in Ladder, FBD, Grafcet/SFC of gestructureerde tekst, compileer en zie je programma live draaien op een ingebouwde virtuele PLC. Met meer dan 150 standaardblokken, observatie- en forceertabellen, voorbeeldsjablonen en PLC Link om de machines van IndustryLab te besturen.",
+    "pl": "Pisz w Ladder, FBD, Grafcet/SFC lub tekście strukturalnym, kompiluj i obserwuj program działający na żywo na wbudowanym wirtualnym PLC. Zawiera ponad 150 standardowych bloków, tabele podglądu i wymuszania, przykładowe szablony oraz PLC Link do sterowania maszynami IndustryLab.",
+    "tr": "Ladder, FBD, Grafcet/SFC veya yapılandırılmış metin ile yazın, derleyin ve programınızın yerleşik sanal PLC’de canlı çalışmasını izleyin. 150’den fazla standart blok, izleme ve zorlama tabloları, örnek şablonlar ve IndustryLab makinelerini kontrol etmek için PLC Link içerir.",
+    "ru": "Пишите на Ladder, FBD, Grafcet/SFC или структурированном тексте, компилируйте и наблюдайте за работой программы вживую на встроенном виртуальном ПЛК. Более 150 стандартных блоков, таблицы наблюдения и принудительных значений, примеры и PLC Link для управления машинами IndustryLab.",
+    "ja": "Ladder、FBD、Grafcet/SFC、構造化テキストで記述してコンパイルし、内蔵の仮想 PLC でプログラムが動く様子をリアルタイムで確認できます。150 以上の標準ブロック、ウォッチテーブルと強制テーブル、サンプルテンプレート、IndustryLab の機械を制御する PLC Link を備えています。",
+    "ko": "Ladder, FBD, Grafcet/SFC 또는 구조화 텍스트로 작성하고 컴파일하여 내장 가상 PLC에서 프로그램이 실시간으로 실행되는 모습을 확인하세요. 150개 이상의 표준 블록, 감시 및 강제 테이블, 예제 템플릿, IndustryLab 기계를 제어하는 PLC Link를 제공합니다.",
+    "vi": "Viết bằng Ladder, FBD, Grafcet/SFC hoặc văn bản có cấu trúc, biên dịch và xem chương trình chạy trực tiếp trên PLC ảo tích hợp. Có hơn 150 khối chuẩn, bảng theo dõi và cưỡng bức, mẫu ví dụ và PLC Link để điều khiển máy trong IndustryLab.",
+    "id": "Tulis dalam Ladder, FBD, Grafcet/SFC, atau teks terstruktur, kompilasi, dan saksikan program Anda berjalan langsung di PLC virtual bawaan. Mencakup lebih dari 150 blok standar, tabel pantau dan paksa, templat contoh, dan PLC Link untuk mengendalikan mesin IndustryLab."
+  },
+  "links": {
+    "store": "https://robolacytech.itch.io/protocode",
+    "video": "https://www.youtube.com/watch?v=5jW32hjP3J4",
+    "support": "https://robolacytech.com/contact/"
+  },
+  "detection": {
+    "windows": {
+      "innoAppId": "{56D841EF-8789-4203-8D39-EAF8ECDEC4B1}",
+      "executable": "ProtoCode.exe"
+    },
+    "linux": {
+      "debName": "protocode",
+      "executable": "/usr/bin/protocode"
+    }
+  },
+  "accent": "#7BAFED",
+  "banner": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/software/protocode.jpg",
+  "screenshots": [
+    "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/screenshots/protocode-1.jpg",
+    "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/screenshots/protocode-2.jpg"
+  ],
+  "latest": "2026.3.0",
+  "releases": [
+    {
+      "version": "2026.3.0",
+      "tag": "protocode-v2026.3.0",
+      "date": "2027-01-01",
+      "channel": "stable",
+      "notes": "https://github.com/RoboLacyTech/software-distribution/releases/tag/protocode-v2026.3.0",
+      "packages": [
+        {
+          "platform": "windows",
+          "architecture": "x64",
+          "packageType": "exe",
+          "fileName": "protocode-2026.3.0-windows-x64.exe",
+          "url": "https://github.com/RoboLacyTech/software-distribution/releases/download/protocode-v2026.3.0/protocode-2026.3.0-windows-x64.exe",
+          "size": 41908362,
+          "sha256": "8999cd37429bf08de3f6c0227469bb5feb194a28a8f505f1bbaa98135c279015"
+        },
+        {
+          "platform": "linux",
+          "architecture": "x64",
+          "packageType": "deb",
+          "fileName": "protocode-2026.3.0-linux-x64.deb",
+          "url": "https://github.com/RoboLacyTech/software-distribution/releases/download/protocode-v2026.3.0/protocode-2026.3.0-linux-x64.deb",
+          "size": 54245388,
+          "sha256": "b1e6de00bf3b80e3ccaf66c8b6f3252c325bb4e99ffcceefd459cc86bf0dfa46"
+        }
+      ]
+    }
+  ]
+}

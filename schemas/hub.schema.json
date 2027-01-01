@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/schemas/hub.schema.json",
+  "title": "RoboLacyTech Hub content",
+  "description": "Links, news and videos shown by RoboLacyTech Hub. Editing hub/hub.json updates every installed Hub without a new release.",
+  "type": "object",
+  "required": ["schemaVersion", "links", "news"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "type": "integer", "minimum": 1 },
+    "links": {
+      "description": "A missing or null link is not shown.",
+      "type": "object",
+      "properties": {
+        "website": { "$ref": "#/$defs/httpsUrl" },
+        "documentation": { "$ref": "#/$defs/httpsUrl" },
+        "contact": { "$ref": "#/$defs/httpsUrl" },
+        "email": { "type": ["string", "null"], "pattern": "^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$" },
+        "patreon": { "$ref": "#/$defs/httpsUrl" },
+        "coffee": { "description": "Ko-fi, Buy Me a Coffee or similar.", "$ref": "#/$defs/httpsUrl" },
+        "youtube": { "$ref": "#/$defs/httpsUrl" },
+        "instagram": { "$ref": "#/$defs/httpsUrl" },
+        "itch": { "$ref": "#/$defs/httpsUrl" },
+        "github": { "$ref": "#/$defs/httpsUrl" },
+        "issues": { "$ref": "#/$defs/httpsUrl" }
+      }
+    },
+    "news": { "type": "array", "maxItems": 100, "items": { "$ref": "#/$defs/newsItem" } },
+    "videos": { "type": "array", "maxItems": 500, "items": { "$ref": "#/$defs/video" } }
+  },
+  "$defs": {
+    "httpsUrl": { "type": ["string", "null"], "pattern": "^https://[^\\s]+$" },
+    "localizedText": {
+      "description": "Text by language. Only en is required; it is shown when the user's language is missing.",
+      "type": "object",
+      "required": ["en"],
+      "additionalProperties": false,
+      "properties": {
+        "en": { "type": "string", "minLength": 1 },
+        "es": { "type": "string", "minLength": 1 },
+        "zh-CN": { "type": "string", "minLength": 1 },
+        "zh-TW": { "type": "string", "minLength": 1 },
+        "pt-BR": { "type": "string", "minLength": 1 },
+        "fr": { "type": "string", "minLength": 1 },
+        "de": { "type": "string", "minLength": 1 },
+        "it": { "type": "string", "minLength": 1 },
+        "nl": { "type": "string", "minLength": 1 },
+        "pl": { "type": "string", "minLength": 1 },
+        "tr": { "type": "string", "minLength": 1 },
+        "ru": { "type": "string", "minLength": 1 },
+        "ja": { "type": "string", "minLength": 1 },
+        "ko": { "type": "string", "minLength": 1 },
+        "vi": { "type": "string", "minLength": 1 },
+        "id": { "type": "string", "minLength": 1 }
+      }
+    },
+    "newsItem": {
+      "type": "object",
+      "required": ["id", "date", "kind", "title", "body"],
+      "properties": {
+        "id": { "description": "Unique and permanent: the Hub remembers dismissed news by id.", "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "date": { "description": "YYYY-MM-DD.", "type": "string", "format": "date" },
+        "kind": { "enum": ["update", "announcement", "video", "support"] },
+        "title": { "$ref": "#/$defs/localizedText" },
+        "body": { "$ref": "#/$defs/localizedText" },
+        "productId": { "description": "Product id from catalog.json.", "type": ["string", "null"] },
+        "image": { "$ref": "#/$defs/httpsUrl" },
+        "link": { "$ref": "#/$defs/httpsUrl" },
+        "linkLabel": { "$ref": "#/$defs/localizedText" },
+        "expires": { "description": "Last day the item is shown, YYYY-MM-DD.", "type": ["string", "null"], "format": "date" }
+      }
+    },
+    "video": {
+      "type": "object",
+      "required": ["id", "date", "kind", "title"],
+      "properties": {
+        "id": { "description": "YouTube video id: the 11 characters after watch?v= or /shorts/.", "type": "string", "pattern": "^[A-Za-z0-9_-]{11}$" },
+        "date": { "description": "YYYY-MM-DD.", "type": "string", "format": "date" },
+        "kind": { "enum": ["tutorial", "short", "trailer", "news"] },
+        "title": { "$ref": "#/$defs/localizedText" },
+        "products": { "description": "Product ids from catalog.json: the video appears in the section of each one. Empty: Other videos.", "type": "array", "uniqueItems": true, "items": { "type": "string" } },
+        "seconds": { "description": "Duration in seconds.", "type": "integer", "minimum": 0 },
+        "language": { "description": "Spoken language, e.g. en or es.", "type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$" }
+      }
+    }
+  }
+}

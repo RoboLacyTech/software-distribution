@@ -7,8 +7,9 @@ on:
       - catalog.json
       - applications/**
       - tools/**
+      - hub/**
       - schemas/**
-      - assets/icons/**
+      - assets/**
       - scripts/validate.py
       - .github/workflows/validate.yml
   pull_request:
@@ -16,8 +17,9 @@ on:
       - catalog.json
       - applications/**
       - tools/**
+      - hub/**
       - schemas/**
-      - assets/icons/**
+      - assets/**
       - scripts/validate.py
       - .github/workflows/validate.yml
   workflow_dispatch:

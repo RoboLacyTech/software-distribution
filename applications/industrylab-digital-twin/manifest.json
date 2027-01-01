@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schemas/manifest.schema.json",
+  "schemaVersion": 1,
+  "id": "industrylab-digital-twin",
+  "name": "IndustryLab Digital Twin",
+  "type": "application",
+  "description": "Creation and simulation of digital twins. In development.",
+  "publisher": "RoboLacyTech",
+  "homepage": "https://robolacytech.com/",
+  "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/industrylab-digital-twin.png",
+  "localizedSummary": {
+    "en": "Creation and simulation of digital twins.",
+    "es": "Creación y simulación de gemelos digitales.",
+    "zh-CN": "创建和仿真数字孪生。",
+    "zh-TW": "建立和模擬數位分身。",
+    "pt-BR": "Criação e simulação de gêmeos digitais.",
+    "fr": "Création et simulation de jumeaux numériques.",
+    "de": "Erstellung und Simulation digitaler Zwillinge.",
+    "it": "Creazione e simulazione di gemelli digitali.",
+    "nl": "Digitale tweelingen maken en simuleren.",
+    "pl": "Tworzenie i symulacja cyfrowych bliźniaków.",
+    "tr": "Dijital ikiz oluşturma ve simülasyonu.",
+    "ru": "Создание и моделирование цифровых двойников.",
+    "ja": "デジタルツインの作成とシミュレーション。",
+    "ko": "디지털 트윈 제작 및 시뮬레이션.",
+    "vi": "Tạo và mô phỏng bản sao số.",
+    "id": "Pembuatan dan simulasi kembaran digital."
+  },
+  "localizedDescription": {
+    "en": "Creation and simulation of digital twins. In development.",
+    "es": "Creación y simulación de gemelos digitales. En desarrollo.",
+    "zh-CN": "创建和仿真数字孪生。开发中。",
+    "zh-TW": "建立和模擬數位分身。開發中。",
+    "pt-BR": "Criação e simulação de gêmeos digitais. Em desenvolvimento.",
+    "fr": "Création et simulation de jumeaux numériques. En développement.",
+    "de": "Erstellung und Simulation digitaler Zwillinge. In Entwicklung.",
+    "it": "Creazione e simulazione di gemelli digitali. In sviluppo.",
+    "nl": "Digitale tweelingen maken en simuleren. In ontwikkeling.",
+    "pl": "Tworzenie i symulacja cyfrowych bliźniaków. W przygotowaniu.",
+    "tr": "Dijital ikiz oluşturma ve simülasyonu. Geliştiriliyor.",
+    "ru": "Создание и моделирование цифровых двойников. В разработке.",
+    "ja": "デジタルツインの作成とシミュレーション。開発中です。",
+    "ko": "디지털 트윈 제작 및 시뮬레이션. 개발 중입니다.",
+    "vi": "Tạo và mô phỏng bản sao số. Đang phát triển.",
+    "id": "Pembuatan dan simulasi kembaran digital. Dalam pengembangan."
+  },
+  "detection": {
+    "windows": {
+      "innoAppId": "{C611A1A8-1E1E-463E-89F1-491CDB3C915B}"
+    }
+  },
+  "accent": "#FAB934",
+  "banner": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/software/industrylab-digital-twin.jpg",
+  "comingSoon": true,
+  "latest": null,
+  "releases": []
+}

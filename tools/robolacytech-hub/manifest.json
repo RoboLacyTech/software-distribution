@@ -1,0 +1,84 @@
+{
+  "$schema": "../../schemas/manifest.schema.json",
+  "schemaVersion": 1,
+  "id": "robolacytech-hub",
+  "name": "RoboLacyTech Hub",
+  "type": "tool",
+  "description": "Install, update and discover RoboLacyTech software.",
+  "publisher": "RoboLacyTech",
+  "homepage": "https://robolacytech.com/",
+  "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech.png",
+  "localizedSummary": {
+    "en": "Install, update and discover RoboLacyTech software.",
+    "es": "Instala, actualiza y descubre el software de RoboLacyTech.",
+    "zh-CN": "安装、更新和发现 RoboLacyTech 软件。",
+    "zh-TW": "安裝、更新和探索 RoboLacyTech 軟體。",
+    "pt-BR": "Instale, atualize e descubra o software da RoboLacyTech.",
+    "fr": "Installez, mettez à jour et découvrez les logiciels RoboLacyTech.",
+    "de": "RoboLacyTech-Software installieren, aktualisieren und entdecken.",
+    "it": "Installa, aggiorna e scopri il software RoboLacyTech.",
+    "nl": "Installeer, update en ontdek de software van RoboLacyTech.",
+    "pl": "Instaluj, aktualizuj i odkrywaj oprogramowanie RoboLacyTech.",
+    "tr": "RoboLacyTech yazılımlarını yükleyin, güncelleyin ve keşfedin.",
+    "ru": "Устанавливайте, обновляйте и открывайте для себя программы RoboLacyTech.",
+    "ja": "RoboLacyTech のソフトウェアをインストール、更新、発見できます。",
+    "ko": "RoboLacyTech 소프트웨어를 설치하고 업데이트하고 찾아보세요.",
+    "vi": "Cài đặt, cập nhật và khám phá phần mềm RoboLacyTech.",
+    "id": "Pasang, perbarui, dan temukan perangkat lunak RoboLacyTech."
+  },
+  "localizedDescription": {
+    "en": "Install, update and discover RoboLacyTech software.",
+    "es": "Instala, actualiza y descubre el software de RoboLacyTech.",
+    "zh-CN": "安装、更新和发现 RoboLacyTech 软件。",
+    "zh-TW": "安裝、更新和探索 RoboLacyTech 軟體。",
+    "pt-BR": "Instale, atualize e descubra o software da RoboLacyTech.",
+    "fr": "Installez, mettez à jour et découvrez les logiciels RoboLacyTech.",
+    "de": "RoboLacyTech-Software installieren, aktualisieren und entdecken.",
+    "it": "Installa, aggiorna e scopri il software RoboLacyTech.",
+    "nl": "Installeer, update en ontdek de software van RoboLacyTech.",
+    "pl": "Instaluj, aktualizuj i odkrywaj oprogramowanie RoboLacyTech.",
+    "tr": "RoboLacyTech yazılımlarını yükleyin, güncelleyin ve keşfedin.",
+    "ru": "Устанавливайте, обновляйте и открывайте для себя программы RoboLacyTech.",
+    "ja": "RoboLacyTech のソフトウェアをインストール、更新、発見できます。",
+    "ko": "RoboLacyTech 소프트웨어를 설치하고 업데이트하고 찾아보세요.",
+    "vi": "Cài đặt, cập nhật và khám phá phần mềm RoboLacyTech.",
+    "id": "Pasang, perbarui, dan temukan perangkat lunak RoboLacyTech."
+  },
+  "detection": {
+    "linux": {
+      "debName": "robolacytech-hub",
+      "executable": "/usr/bin/robolacytech-hub"
+    }
+  },
+  "accent": "#FFC000",
+  "latest": "1.0.0",
+  "releases": [
+    {
+      "version": "1.0.0",
+      "tag": "robolacytech-hub-v1.0.0",
+      "date": "2027-01-01",
+      "channel": "stable",
+      "notes": "https://github.com/RoboLacyTech/software-distribution/releases/tag/robolacytech-hub-v1.0.0",
+      "packages": [
+        {
+          "platform": "windows",
+          "architecture": "x64",
+          "packageType": "exe",
+          "fileName": "robolacytech-hub-1.0.0-windows-x64.exe",
+          "url": "https://github.com/RoboLacyTech/software-distribution/releases/download/robolacytech-hub-v1.0.0/robolacytech-hub-1.0.0-windows-x64.exe",
+          "size": 70788098,
+          "sha256": "ce2fc790940e8b8ddeb8aadb0357c5e4a679869a4a4cff4b68c770479d6a2222"
+        },
+        {
+          "platform": "linux",
+          "architecture": "x64",
+          "packageType": "deb",
+          "fileName": "robolacytech-hub-1.0.0-linux-x64.deb",
+          "url": "https://github.com/RoboLacyTech/software-distribution/releases/download/robolacytech-hub-v1.0.0/robolacytech-hub-1.0.0-linux-x64.deb",
+          "size": 56282008,
+          "sha256": "adaaf466ea44d2c46e26c76980fe1fc1ad7a2a663dfc48fb5e800462c60ef500"
+        }
+      ]
+    }
+  ]
+}

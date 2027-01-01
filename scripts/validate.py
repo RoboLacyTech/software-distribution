@@ -1,13 +1,16 @@
-"""Validate catalog.json and every product manifest.
+"""Validate catalog.json, every product manifest and hub/hub.json.
 
 Checks:
-  - catalog.json and each manifest against their JSON Schemas
+  - catalog.json, each manifest and hub/hub.json against their JSON Schemas
   - no duplicate product ids; every catalog entry has an existing, valid manifest
   - manifest id/type match the catalog and the folder (applications/ or tools/)
   - no manifest folder missing from the catalog
   - releases: unique versions, tag == <id>-v<version>, url == .../download/<tag>/<fileName>,
     latest points to a stable release
-  - local icons referenced through raw.githubusercontent.com exist
+  - package file names match their type; exe/msi and deb packages have a detection rule
+  - comingSoon is not combined with a published stable release
+  - hub news and videos: unique ids and existing products
+  - local icons, banners and images referenced through raw.githubusercontent.com exist
 
 Usage: python scripts/validate.py   (requires: pip install jsonschema)
 """
@@ -21,6 +24,8 @@ from jsonschema import Draft202012Validator, FormatChecker
 ROOT = Path(__file__).resolve().parent.parent
 RAW_PREFIX = "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/"
 DOWNLOAD_PREFIX = "https://github.com/RoboLacyTech/software-distribution/releases/download/"
+
+HUB_ID = "robolacytech-hub"
 
 errors: list[str] = []
 
@@ -47,9 +52,9 @@ def schema_errors(v: Draft202012Validator, data, label: str) -> bool:
     return not found
 
 
-def check_icon(url: str | None, label: str) -> None:
+def check_asset(url: str | None, label: str) -> None:
     if url and url.startswith(RAW_PREFIX) and not (ROOT / url[len(RAW_PREFIX):]).is_file():
-        errors.append(f"{label}: icon file not found: {url[len(RAW_PREFIX):]}")
+        errors.append(f"{label}: file not found: {url[len(RAW_PREFIX):]}")
 
 
 def check_releases(m: dict, label: str) -> None:
@@ -64,9 +69,46 @@ def check_releases(m: dict, label: str) -> None:
             url = f"{DOWNLOAD_PREFIX}{tag}/{p['fileName']}"
             if p["url"] != url:
                 errors.append(f"{label}: release {r['version']}: url must be '{url}'")
+            if not p["fileName"].lower().endswith("." + p["packageType"]):
+                errors.append(f"{label}: release {r['version']}: {p['fileName']} is not a {p['packageType']} file")
+            check_detection(m, p, label)
     latest = m["latest"]
     if latest is not None and not any(r["version"] == latest and r["channel"] == "stable" for r in m["releases"]):
         errors.append(f"{label}: latest '{latest}' is not a stable release in releases")
+    if latest is not None and m.get("comingSoon"):
+        errors.append(f"{label}: comingSoon must be removed once a stable release is published")
+
+
+def check_detection(m: dict, package: dict, label: str) -> None:
+    """Without a rule, the Hub cannot tell whether an installer worked. The Hub itself updates on its own."""
+    if m["id"] == HUB_ID:
+        return
+    rule = {"exe": ("windows", "innoAppId"), "msi": ("windows", "innoAppId"), "deb": ("linux", "debName")}.get(package["packageType"])
+    if rule and not ((m.get("detection") or {}).get(rule[0]) or {}).get(rule[1]):
+        errors.append(f"{label}: {package['fileName']} needs detection.{rule[0]}.{rule[1]}")
+
+
+def check_hub(ids: list[str]) -> None:
+    label = "hub/hub.json"
+    if not (ROOT / label).is_file():
+        return
+    hub = load(ROOT / label)
+    if hub is None or not schema_errors(validator("hub.schema.json"), hub, label):
+        return
+    news = [n["id"] for n in hub["news"]]
+    for dup in sorted({i for i in news if news.count(i) > 1}):
+        errors.append(f"{label}: duplicate news id '{dup}'")
+    for n in hub["news"]:
+        if n.get("productId") and n["productId"] not in ids:
+            errors.append(f"{label}: {n['id']}: unknown product '{n['productId']}'")
+        check_asset(n.get("image"), f"{label}: {n['id']}")
+    videos = [v["id"] for v in hub.get("videos", [])]
+    for dup in sorted({i for i in videos if videos.count(i) > 1}):
+        errors.append(f"{label}: duplicate video '{dup}'")
+    for v in hub.get("videos", []):
+        for product in v.get("products", []):
+            if product not in ids:
+                errors.append(f"{label}: video {v['id']}: unknown product '{product}'")
 
 
 def main() -> int:
@@ -86,7 +128,7 @@ def main() -> int:
         label = p["manifest"]
         path = ROOT / p["manifest"]
         listed.add(path.resolve())
-        check_icon(p.get("icon"), f"catalog.json: {p['id']}")
+        check_asset(p.get("icon"), f"catalog.json: {p['id']}")
 
         folder = path.parent
         if folder.name != p["id"]:
@@ -107,15 +149,20 @@ def main() -> int:
             errors.append(f"{label}: type '{m['type']}' does not match catalog type '{p['type']}'")
         if m["schemaVersion"] != catalog["schemaVersion"]:
             errors.append(f"{label}: schemaVersion differs from catalog.json")
-        check_icon(m.get("icon"), label)
+        check_asset(m.get("icon"), label)
+        check_asset(m.get("banner"), label)
+        for screenshot in m.get("screenshots", []):
+            check_asset(screenshot, label)
         check_releases(m, label)
 
     for path in sorted([*ROOT.glob("applications/*/manifest.json"), *ROOT.glob("tools/*/manifest.json")]):
         if path.resolve() not in listed:
             errors.append(f"{path.relative_to(ROOT).as_posix()}: not listed in catalog.json")
 
+    check_hub(ids)
+
     if not errors:
-        print(f"OK: catalog.json and {len(catalog['products'])} manifest(s) are valid.")
+        print(f"OK: catalog.json, hub.json and {len(catalog['products'])} manifest(s) are valid.")
     return report()
 
 

@@ -5,14 +5,91 @@
   "homepage": "https://robolacytech.com/",
   "products": [
     {
+      "id": "protocode",
+      "name": "ProtoCode",
+      "type": "application",
+      "summary": "Program, test and simulate PLCs in all four IEC 61131-3 languages.",
+      "manifest": "applications/protocode/manifest.json",
+      "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/protocode.png",
+      "homepage": "https://robolacytech.com/software/protocode/",
+      "tags": [
+        "plc",
+        "iec-61131-3",
+        "simulation"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "industrylab-3d",
+      "name": "IndustryLab 3D",
+      "type": "application",
+      "summary": "Build and simulate industrial automation cells in 3D.",
+      "manifest": "applications/industrylab-3d/manifest.json",
+      "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/industrylab-3d.png",
+      "homepage": "https://robolacytech.com/software/industrylab-3d/",
+      "tags": [
+        "automation",
+        "robotics",
+        "simulation"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "industrylab-fluid",
+      "name": "IndustryLab Fluid",
+      "type": "application",
+      "summary": "Design and simulate pneumatic and electro-pneumatic circuits in 3D.",
+      "manifest": "applications/industrylab-fluid/manifest.json",
+      "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/industrylab-fluid.png",
+      "homepage": "https://robolacytech.com/software/industrylab-fluid/",
+      "tags": [
+        "pneumatics",
+        "electro-pneumatics",
+        "simulation"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "industrylab-electric",
+      "name": "IndustryLab Electric",
+      "type": "application",
+      "summary": "Electrical design and simulation.",
+      "manifest": "applications/industrylab-electric/manifest.json",
+      "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/industrylab-electric.png",
+      "homepage": "https://robolacytech.com/",
+      "tags": [
+        "electrical",
+        "simulation"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "industrylab-digital-twin",
+      "name": "IndustryLab Digital Twin",
+      "type": "application",
+      "summary": "Creation and simulation of digital twins.",
+      "manifest": "applications/industrylab-digital-twin/manifest.json",
+      "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/industrylab-digital-twin.png",
+      "homepage": "https://robolacytech.com/",
+      "tags": [
+        "digital-twin",
+        "simulation"
+      ],
+      "status": "active"
+    },
+    {
       "id": "robolacytech-cli",
       "name": "RoboLacyTech CLI",
       "type": "tool",
       "summary": "Unified command-line interface for controlling and automating RoboLacyTech software through AI agents, scripts, and external tools.",
       "manifest": "tools/robolacytech-cli/manifest.json",
-      "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech.png",
+      "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech-cli.png",
       "homepage": "https://robolacytech.com/",
-      "tags": ["cli", "automation", "ai-agents"],
+      "tags": [
+        "cli",
+        "automation",
+        "ai-agents"
+      ],
       "status": "active"
     },
     {
@@ -21,10 +98,28 @@
       "type": "library",
       "summary": "Lightweight named-variable link between RoboLacyTech software and microcontrollers.",
       "manifest": "tools/robolacytech-arduino/manifest.json",
+      "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech-arduino.png",
+      "homepage": "https://robolacytech.com/",
+      "tags": [
+        "arduino",
+        "library",
+        "communication"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "robolacytech-hub",
+      "name": "RoboLacyTech Hub",
+      "type": "tool",
+      "summary": "Install, update and discover RoboLacyTech software.",
+      "manifest": "tools/robolacytech-hub/manifest.json",
       "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech.png",
       "homepage": "https://robolacytech.com/",
-      "tags": ["arduino", "library", "communication"],
-      "status": "active"
+      "tags": [
+        "hub",
+        "installer"
+      ],
+      "status": "hidden"
     }
   ]
 }

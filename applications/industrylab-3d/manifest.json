@@ -1,0 +1,86 @@
+{
+  "$schema": "../../schemas/manifest.schema.json",
+  "schemaVersion": 1,
+  "id": "industrylab-3d",
+  "name": "IndustryLab 3D",
+  "type": "application",
+  "description": "Assemble production lines with conveyors, sensors, sorters, operator panels and industrial robots. Teach the robots their targets, wire everything to a virtual PLC and control the machine from ProtoCode, Siemens S7, Modbus TCP or OPC UA.",
+  "publisher": "RoboLacyTech",
+  "homepage": "https://robolacytech.com/software/industrylab-3d/",
+  "documentation": "https://robolacytech.com/docs/industrylab-3d/",
+  "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/industrylab-3d.png",
+  "localizedSummary": {
+    "en": "Build and simulate industrial automation cells in 3D.",
+    "es": "Construye y simula celdas de automatización industrial en 3D.",
+    "zh-CN": "在 3D 中构建和仿真工业自动化单元。",
+    "zh-TW": "在 3D 中建構和模擬工業自動化單元。",
+    "pt-BR": "Construa e simule células de automação industrial em 3D.",
+    "fr": "Construisez et simulez des cellules d’automatisation industrielle en 3D.",
+    "de": "Industrielle Automatisierungszellen in 3D bauen und simulieren.",
+    "it": "Costruisci e simula celle di automazione industriale in 3D.",
+    "nl": "Bouw en simuleer industriële automatiseringscellen in 3D.",
+    "pl": "Buduj i symuluj przemysłowe cele zautomatyzowane w 3D.",
+    "tr": "Endüstriyel otomasyon hücrelerini 3D olarak kurun ve simüle edin.",
+    "ru": "Создавайте и моделируйте ячейки промышленной автоматизации в 3D.",
+    "ja": "産業用オートメーションセルを 3D で構築し、シミュレーションします。",
+    "ko": "산업 자동화 셀을 3D로 만들고 시뮬레이션합니다.",
+    "vi": "Xây dựng và mô phỏng các ô tự động hóa công nghiệp trong 3D.",
+    "id": "Bangun dan simulasikan sel otomasi industri dalam 3D."
+  },
+  "localizedDescription": {
+    "en": "Assemble production lines with conveyors, sensors, sorters, operator panels and industrial robots. Teach the robots their targets, wire everything to a virtual PLC and control the machine from ProtoCode, Siemens S7, Modbus TCP or OPC UA.",
+    "es": "Monta líneas de producción con cintas, sensores, clasificadores, paneles de operador y robots industriales. Enseña los puntos a los robots, conéctalo todo a un PLC virtual y controla la máquina desde ProtoCode, Siemens S7, Modbus TCP u OPC UA.",
+    "zh-CN": "使用传送带、传感器、分拣装置、操作面板和工业机器人搭建生产线。为机器人示教点位，将一切连接到虚拟 PLC，并通过 ProtoCode、Siemens S7、Modbus TCP 或 OPC UA 控制机器。",
+    "zh-TW": "使用輸送帶、感測器、分揀裝置、操作面板和工業機器人組裝生產線。為機器人教導點位，將一切連接到虛擬 PLC，並透過 ProtoCode、Siemens S7、Modbus TCP 或 OPC UA 控制機器。",
+    "pt-BR": "Monte linhas de produção com esteiras, sensores, classificadores, painéis de operação e robôs industriais. Ensine os pontos aos robôs, conecte tudo a um PLC virtual e controle a máquina pelo ProtoCode, Siemens S7, Modbus TCP ou OPC UA.",
+    "fr": "Assemblez des lignes de production avec convoyeurs, capteurs, trieurs, pupitres opérateur et robots industriels. Apprenez leurs points aux robots, reliez le tout à un automate virtuel et pilotez la machine depuis ProtoCode, Siemens S7, Modbus TCP ou OPC UA.",
+    "de": "Bauen Sie Produktionslinien mit Förderbändern, Sensoren, Sortierern, Bedienpulten und Industrierobotern. Teachen Sie den Robotern ihre Punkte, verbinden Sie alles mit einer virtuellen SPS und steuern Sie die Maschine über ProtoCode, Siemens S7, Modbus TCP oder OPC UA.",
+    "it": "Assembla linee di produzione con nastri, sensori, selezionatori, pannelli operatore e robot industriali. Insegna i punti ai robot, collega tutto a un PLC virtuale e controlla la macchina da ProtoCode, Siemens S7, Modbus TCP o OPC UA.",
+    "nl": "Stel productielijnen samen met transportbanden, sensoren, sorteerders, bedieningspanelen en industriële robots. Leer de robots hun punten aan, verbind alles met een virtuele PLC en bestuur de machine vanuit ProtoCode, Siemens S7, Modbus TCP of OPC UA.",
+    "pl": "Składaj linie produkcyjne z przenośników, czujników, sortowników, paneli operatorskich i robotów przemysłowych. Naucz roboty punktów, połącz wszystko z wirtualnym PLC i steruj maszyną z ProtoCode, Siemens S7, Modbus TCP lub OPC UA.",
+    "tr": "Konveyörler, sensörler, ayırıcılar, operatör panelleri ve endüstriyel robotlarla üretim hatları kurun. Robotlara noktalarını öğretin, her şeyi sanal bir PLC’ye bağlayın ve makineyi ProtoCode, Siemens S7, Modbus TCP veya OPC UA ile kontrol edin.",
+    "ru": "Собирайте производственные линии из конвейеров, датчиков, сортировщиков, панелей оператора и промышленных роботов. Обучайте роботов точкам, подключайте всё к виртуальному ПЛК и управляйте машиной из ProtoCode, Siemens S7, Modbus TCP или OPC UA.",
+    "ja": "コンベヤー、センサー、仕分け装置、操作パネル、産業用ロボットで生産ラインを組み立てます。ロボットに位置を教示し、すべてを仮想 PLC に接続して、ProtoCode、Siemens S7、Modbus TCP、OPC UA から機械を制御できます。",
+    "ko": "컨베이어, 센서, 분류기, 조작 패널, 산업용 로봇으로 생산 라인을 조립하세요. 로봇에 위치를 티칭하고 모든 것을 가상 PLC에 연결하여 ProtoCode, Siemens S7, Modbus TCP 또는 OPC UA로 기계를 제어할 수 있습니다.",
+    "vi": "Lắp ráp dây chuyền sản xuất với băng tải, cảm biến, bộ phân loại, bảng điều khiển và robot công nghiệp. Dạy điểm cho robot, kết nối mọi thứ với PLC ảo và điều khiển máy từ ProtoCode, Siemens S7, Modbus TCP hoặc OPC UA.",
+    "id": "Rakit lini produksi dengan konveyor, sensor, penyortir, panel operator, dan robot industri. Ajarkan titik kepada robot, hubungkan semuanya ke PLC virtual, dan kendalikan mesin dari ProtoCode, Siemens S7, Modbus TCP, atau OPC UA."
+  },
+  "links": {
+    "store": "https://robolacytech.itch.io/industrylab-industrial-automation-simulator-3d",
+    "video": "https://www.youtube.com/watch?v=XeSMcTRf2WI",
+    "support": "https://robolacytech.com/contact/"
+  },
+  "detection": {
+    "windows": {
+      "innoAppId": "{3E688D82-DE9F-4092-971E-5711497A59D1}",
+      "executable": "Industrylab.exe"
+    }
+  },
+  "accent": "#40CF83",
+  "banner": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/software/industrylab-3d.jpg",
+  "screenshots": [
+    "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/screenshots/industrylab-3d-1.jpg",
+    "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/screenshots/industrylab-3d-2.jpg"
+  ],
+  "latest": "2026.1.4",
+  "releases": [
+    {
+      "version": "2026.1.4",
+      "tag": "industrylab-3d-v2026.1.4",
+      "date": "2027-01-01",
+      "channel": "stable",
+      "notes": "https://github.com/RoboLacyTech/software-distribution/releases/tag/industrylab-3d-v2026.1.4",
+      "packages": [
+        {
+          "platform": "windows",
+          "architecture": "x64",
+          "packageType": "exe",
+          "fileName": "industrylab-3d-2026.1.4-windows-x64.exe",
+          "url": "https://github.com/RoboLacyTech/software-distribution/releases/download/industrylab-3d-v2026.1.4/industrylab-3d-2026.1.4-windows-x64.exe",
+          "size": 360461940,
+          "sha256": "d675e30865acee6f06cbc9f64d05c10eeb614e8ea6a2288b464ad7e590939014"
+        }
+      ]
+    }
+  ]
+}

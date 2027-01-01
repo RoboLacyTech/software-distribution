@@ -8,7 +8,58 @@
   "publisher": "RoboLacyTech",
   "homepage": "https://robolacytech.com/",
   "documentation": "https://robolacytech.com/docs/protocode/guide/automation/",
-  "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech.png",
+  "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/robolacytech-cli.png",
+  "localizedSummary": {
+    "en": "Unified command-line interface for controlling and automating RoboLacyTech software through AI agents, scripts, and external tools.",
+    "es": "Interfaz de línea de comandos unificada para controlar y automatizar el software de RoboLacyTech con agentes de IA, scripts y herramientas externas.",
+    "zh-CN": "统一的命令行界面，可通过 AI 智能体、脚本和外部工具控制并自动化 RoboLacyTech 软件。",
+    "zh-TW": "統一的命令列介面，可透過 AI 代理、指令碼和外部工具控制並自動化 RoboLacyTech 軟體。",
+    "pt-BR": "Interface de linha de comando unificada para controlar e automatizar o software da RoboLacyTech com agentes de IA, scripts e ferramentas externas.",
+    "fr": "Interface en ligne de commande unifiée pour piloter et automatiser les logiciels RoboLacyTech avec des agents IA, des scripts et des outils externes.",
+    "de": "Einheitliche Befehlszeile zum Steuern und Automatisieren der RoboLacyTech-Software mit KI-Agenten, Skripten und externen Werkzeugen.",
+    "it": "Interfaccia a riga di comando unificata per controllare e automatizzare il software RoboLacyTech con agenti IA, script e strumenti esterni.",
+    "nl": "Eén opdrachtregelinterface om RoboLacyTech-software te besturen en te automatiseren met AI-agents, scripts en externe hulpmiddelen.",
+    "pl": "Jednolity interfejs wiersza poleceń do sterowania i automatyzacji oprogramowania RoboLacyTech przez agentów AI, skrypty i narzędzia zewnętrzne.",
+    "tr": "RoboLacyTech yazılımlarını yapay zekâ ajanları, betikler ve harici araçlarla kontrol etmek ve otomatikleştirmek için birleşik komut satırı arayüzü.",
+    "ru": "Единый интерфейс командной строки для управления программами RoboLacyTech и их автоматизации с помощью ИИ-агентов, скриптов и внешних инструментов.",
+    "ja": "AI エージェント、スクリプト、外部ツールから RoboLacyTech のソフトウェアを制御・自動化する統合コマンドラインインターフェイス。",
+    "ko": "AI 에이전트, 스크립트, 외부 도구로 RoboLacyTech 소프트웨어를 제어하고 자동화하는 통합 명령줄 인터페이스.",
+    "vi": "Giao diện dòng lệnh thống nhất để điều khiển và tự động hóa phần mềm RoboLacyTech bằng tác nhân AI, tập lệnh và công cụ bên ngoài.",
+    "id": "Antarmuka baris perintah terpadu untuk mengendalikan dan mengotomatiskan perangkat lunak RoboLacyTech lewat agen AI, skrip, dan alat eksternal."
+  },
+  "localizedDescription": {
+    "en": "Unified command-line interface for controlling and automating RoboLacyTech software through AI agents, scripts, and external tools. Installed as the robolacytech command, it currently controls ProtoCode and is designed to integrate the other programs of the RoboLacyTech ecosystem progressively. Every command returns JSON.",
+    "es": "Interfaz de línea de comandos unificada para controlar y automatizar el software de RoboLacyTech con agentes de IA, scripts y herramientas externas. Se usa con el comando robolacytech; actualmente controla ProtoCode y está diseñada para integrar progresivamente los demás programas de RoboLacyTech. Todos los comandos devuelven JSON.",
+    "zh-CN": "统一的命令行界面，可通过 AI 智能体、脚本和外部工具控制并自动化 RoboLacyTech 软件。使用 robolacytech 命令运行，目前可控制 ProtoCode，并将逐步集成 RoboLacyTech 的其他程序。每个命令都返回 JSON。",
+    "zh-TW": "統一的命令列介面，可透過 AI 代理、指令碼和外部工具控制並自動化 RoboLacyTech 軟體。使用 robolacytech 命令執行，目前可控制 ProtoCode，並將逐步整合 RoboLacyTech 的其他程式。每個命令都會傳回 JSON。",
+    "pt-BR": "Interface de linha de comando unificada para controlar e automatizar o software da RoboLacyTech com agentes de IA, scripts e ferramentas externas. Usada com o comando robolacytech, atualmente controla o ProtoCode e foi projetada para integrar aos poucos os demais programas da RoboLacyTech. Todos os comandos retornam JSON.",
+    "fr": "Interface en ligne de commande unifiée pour piloter et automatiser les logiciels RoboLacyTech avec des agents IA, des scripts et des outils externes. Utilisée avec la commande robolacytech, elle pilote actuellement ProtoCode et est conçue pour intégrer progressivement les autres programmes de RoboLacyTech. Toutes les commandes renvoient du JSON.",
+    "de": "Einheitliche Befehlszeile zum Steuern und Automatisieren der RoboLacyTech-Software mit KI-Agenten, Skripten und externen Werkzeugen. Sie wird mit dem Befehl robolacytech verwendet, steuert derzeit ProtoCode und soll nach und nach die übrigen Programme von RoboLacyTech einbinden. Jeder Befehl gibt JSON zurück.",
+    "it": "Interfaccia a riga di comando unificata per controllare e automatizzare il software RoboLacyTech con agenti IA, script e strumenti esterni. Si usa con il comando robolacytech, attualmente controlla ProtoCode ed è progettata per integrare progressivamente gli altri programmi di RoboLacyTech. Ogni comando restituisce JSON.",
+    "nl": "Eén opdrachtregelinterface om RoboLacyTech-software te besturen en te automatiseren met AI-agents, scripts en externe hulpmiddelen. Je gebruikt de opdracht robolacytech; die bestuurt nu ProtoCode en is ontworpen om geleidelijk de andere programma’s van RoboLacyTech te integreren. Elke opdracht geeft JSON terug.",
+    "pl": "Jednolity interfejs wiersza poleceń do sterowania i automatyzacji oprogramowania RoboLacyTech przez agentów AI, skrypty i narzędzia zewnętrzne. Używany poleceniem robolacytech, obecnie steruje ProtoCode i ma stopniowo objąć pozostałe programy RoboLacyTech. Każde polecenie zwraca JSON.",
+    "tr": "RoboLacyTech yazılımlarını yapay zekâ ajanları, betikler ve harici araçlarla kontrol etmek ve otomatikleştirmek için birleşik komut satırı arayüzü. robolacytech komutuyla kullanılır; şu anda ProtoCode’u kontrol eder ve diğer RoboLacyTech programlarını zamanla kapsayacak şekilde tasarlanmıştır. Her komut JSON döndürür.",
+    "ru": "Единый интерфейс командной строки для управления программами RoboLacyTech и их автоматизации с помощью ИИ-агентов, скриптов и внешних инструментов. Вызывается командой robolacytech, сейчас управляет ProtoCode и рассчитан на постепенное подключение остальных программ RoboLacyTech. Каждая команда возвращает JSON.",
+    "ja": "AI エージェント、スクリプト、外部ツールから RoboLacyTech のソフトウェアを制御・自動化する統合コマンドラインインターフェイスです。robolacytech コマンドで使い、現在は ProtoCode を制御できます。RoboLacyTech のほかのプログラムにも順次対応する設計です。すべてのコマンドが JSON を返します。",
+    "ko": "AI 에이전트, 스크립트, 외부 도구로 RoboLacyTech 소프트웨어를 제어하고 자동화하는 통합 명령줄 인터페이스입니다. robolacytech 명령으로 사용하며, 현재 ProtoCode를 제어하고 RoboLacyTech의 다른 프로그램도 점차 통합하도록 설계되었습니다. 모든 명령은 JSON을 반환합니다.",
+    "vi": "Giao diện dòng lệnh thống nhất để điều khiển và tự động hóa phần mềm RoboLacyTech bằng tác nhân AI, tập lệnh và công cụ bên ngoài. Được dùng qua lệnh robolacytech, hiện điều khiển ProtoCode và được thiết kế để dần tích hợp các chương trình khác của RoboLacyTech. Mọi lệnh đều trả về JSON.",
+    "id": "Antarmuka baris perintah terpadu untuk mengendalikan dan mengotomatiskan perangkat lunak RoboLacyTech lewat agen AI, skrip, dan alat eksternal. Digunakan dengan perintah robolacytech, saat ini mengendalikan ProtoCode dan dirancang untuk mengintegrasikan program RoboLacyTech lainnya secara bertahap. Setiap perintah mengembalikan JSON."
+  },
+  "links": {
+    "support": "https://robolacytech.com/contact/"
+  },
+  "detection": {
+    "windows": {
+      "innoAppId": "{F95F52AA-CC8D-4B61-A926-929BCF6FDC0C}",
+      "executable": "robolacytech.exe"
+    },
+    "linux": {
+      "debName": "robolacytech-cli",
+      "executable": "/usr/bin/robolacytech"
+    }
+  },
+  "accent": "#D5DCE6",
+  "banner": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/software/robolacytech-cli.jpg",
   "latest": "1.1.0",
   "releases": [
     {

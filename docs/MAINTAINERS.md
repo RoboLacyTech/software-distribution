@@ -10,6 +10,12 @@ The catalog is designed to be read by **RoboLacyTech Hub** and any other client:
 
 | Product | Type | Manifest |
 |---|---|---|
+| ProtoCode | Application | [`applications/protocode`](../applications/protocode/manifest.json) |
+| IndustryLab 3D | Application | [`applications/industrylab-3d`](../applications/industrylab-3d/manifest.json) |
+| IndustryLab Fluid | Application | [`applications/industrylab-fluid`](../applications/industrylab-fluid/manifest.json) |
+| IndustryLab Electric (in development) | Application | [`applications/industrylab-electric`](../applications/industrylab-electric/manifest.json) |
+| IndustryLab Digital Twin (in development) | Application | [`applications/industrylab-digital-twin`](../applications/industrylab-digital-twin/manifest.json) |
+| RoboLacyTech Hub (hidden) | Tool | [`tools/robolacytech-hub`](../tools/robolacytech-hub/manifest.json) |
 | RoboLacyTech CLI | Tool | [`tools/robolacytech-cli`](../tools/robolacytech-cli/manifest.json) |
 | RoboLacyTech Arduino Library | Library | [`tools/robolacytech-arduino`](../tools/robolacytech-arduino/manifest.json) |
 
@@ -23,9 +29,11 @@ software-distribution/
 ├── tools/                        Manifests of tools and libraries
 │   ├── robolacytech-cli/manifest.json
 │   └── robolacytech-arduino/manifest.json
-├── schemas/                      JSON Schemas for catalog.json and manifest.json
+├── hub/hub.json                  Links, news and videos shown by RoboLacyTech Hub
+├── schemas/                      JSON Schemas
 │   ├── catalog.schema.json
-│   └── manifest.schema.json
+│   ├── manifest.schema.json
+│   └── hub.schema.json
 ├── scripts/validate.py           Consistency checks (run locally and in GitHub Actions)
 ├── .github/workflows/            Validation workflow
 ├── docs/MAINTAINERS.md           This guide
@@ -122,6 +130,18 @@ Both files are validated by the JSON Schemas in [`schemas/`](../schemas). Editor
 
 **Product fields:** `id`, `name`, `type`, `description`, `publisher`, `latest` and `releases` are required; `homepage`, `documentation`, `icon`, `license` and `framework` (e.g. `arduino`) are optional.
 
+**Optional product fields used by RoboLacyTech Hub**
+
+| Field | Description |
+|---|---|
+| `localizedSummary`, `localizedDescription` | `{ "en": "...", "es": "..." }`. Shown instead of `summary` and `description`. See [languages](#languages). |
+| `links` | `store` (e.g. itch.io, offered while there is no package for the user's system), `video`, `support`. |
+| `detection` | How to recognize an installation: `windows.innoAppId`, `windows.executable`, `linux.debName`, `linux.executable`. **Required** to publish `exe`/`msi` (`innoAppId`) or `deb` (`debName`) packages: without it the Hub does not offer them. |
+| `accent` | Accent color, `#RRGGBB`. |
+| `banner` | URL of a wide image in `assets/software/`. |
+| `screenshots` | URLs of 1600×900 images in `assets/screenshots/`. The Hub home page shows the first one large and the second one on the card. Use a new file name when an image changes. |
+| `comingSoon` | `true` while the product is in development. Remove it with the first stable release. |
+
 **Release fields**
 
 | Field | Required | Description |
@@ -132,6 +152,7 @@ Both files are validated by the JSON Schemas in [`schemas/`](../schemas). Editor
 | `channel` | Yes | `stable` or `beta`. |
 | `notes` | No | URL of the release notes. |
 | `minimumHubVersion` | No | Oldest Hub version able to install this release. |
+| `highlights` | No | Main changes: `{ "en": ["..."], "es": ["..."] }`. |
 | `packages` | Yes | One entry per downloadable file. |
 
 **Package fields**
@@ -145,9 +166,21 @@ Both files are validated by the JSON Schemas in [`schemas/`](../schemas). Editor
 | `url` | Yes | `https://github.com/RoboLacyTech/software-distribution/releases/download/<tag>/<fileName>` |
 | `size` | Yes | Size in bytes. |
 | `sha256` | Yes | Lowercase hexadecimal SHA-256 of the file. |
-| `installArguments` | No | Silent-install arguments for `exe` / `msi` installers. |
+| `installArguments` | No | Arguments for `exe` / `msi` installers. The Hub only accepts `/SILENT /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP- /CURRENTUSER /ALLUSERS` (`exe`) and `/qn /qb /quiet /passive /norestart` (`msi`); anything else is ignored. |
 
 An Arduino library, for example, is published as a single `zip` package with `platform` and `architecture` set to `any`.
+
+### `hub/hub.json`
+
+Links (website, Patreon, coffee, YouTube...), news and videos shown by RoboLacyTech Hub. A `null` link is hidden.
+
+**News.** Each news item has a permanent `id`, `date`, `kind` (`update`, `announcement`, `video`, `support`), localized `title` and `body`, and optionally `productId`, `image`, `link`, `linkLabel` and `expires` (last day shown).
+
+**Videos.** Each video has the YouTube `id` (11 characters), `date`, `kind` (`tutorial`, `short`, `trailer`, `news`), localized `title` and optionally `products` (the sections where it appears; none means "Other videos"), `seconds` and `language` (spoken language).
+
+### Languages
+
+Localized texts accept `en`, `es`, `zh-CN`, `zh-TW`, `pt-BR`, `fr`, `de`, `it`, `nl`, `pl`, `tr`, `ru`, `ja`, `ko`, `vi` and `id`. Only `en` is required: it is shown when the user's language is missing.
 
 ## Versioning
 
@@ -190,6 +223,13 @@ An Arduino library, for example, is published as a single `zip` package with `pl
    ```
 
 4. **Update the manifest**: add the release at the top of `releases`, with the real `url`, `size` and `sha256` of every package, and set `latest` (stable releases only).
+   The RoboLacyTech Hub repository includes a tool that does steps 2 and 4 on this local copy (it never uses git or the network):
+
+   ```bash
+   dotnet run --project tools/RltHub.Publisher -- add-release <path-to-software-distribution> protocode 1.0.0 \
+     --notes-en notes.en.txt --notes-es notes.es.txt protocode-1.0.0-windows-x64.exe protocode-1.0.0-linux-x64.deb
+   ```
+
 5. **Check** that each `url` downloads and run the validation (see below).
 6. **Commit to `main`**, e.g. `robolacytech-cli: release 1.0.0`. Clients see the new version as soon as the commit is pushed.
 
@@ -203,7 +243,9 @@ Every push to `main` and every pull request that touches the catalog, manifests,
 - product ids are unique, and each catalog entry has an existing manifest in the right folder with the same `id` and `type`;
 - no manifest exists without a catalog entry;
 - each release tag is `<id>-v<version>`, each package `url` points to that tag, and `latest` is a stable release;
-- referenced icons exist in `assets/icons/`.
+- package file names match their type, and installers have a `detection` rule;
+- `hub/hub.json` is valid and its news and videos refer to existing products;
+- referenced icons, banners, screenshots and images exist in `assets/`.
 
 Run it locally before pushing (its only dependency is `jsonschema`):
 

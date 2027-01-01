@@ -1,0 +1,90 @@
+{
+  "$schema": "../../schemas/manifest.schema.json",
+  "schemaVersion": 1,
+  "id": "industrylab-fluid",
+  "name": "IndustryLab Fluid",
+  "type": "application",
+  "description": "Build circuits on a 3D training panel with real components, see the 2D ISO schematic draw itself and run the simulation to watch air, valves and cylinders move. Add solenoid valves and sensors and control them from a PLC programmed in ProtoCode.",
+  "publisher": "RoboLacyTech",
+  "homepage": "https://robolacytech.com/software/industrylab-fluid/",
+  "documentation": "https://robolacytech.com/docs/industrylab-fluid/",
+  "icon": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/icons/industrylab-fluid.png",
+  "localizedSummary": {
+    "en": "Design and simulate pneumatic and electro-pneumatic circuits in 3D.",
+    "es": "Diseña y simula circuitos neumáticos y electroneumáticos en 3D.",
+    "zh-CN": "在 3D 中设计和仿真气动与电气动回路。",
+    "zh-TW": "在 3D 中設計和模擬氣壓與電氣氣壓迴路。",
+    "pt-BR": "Projete e simule circuitos pneumáticos e eletropneumáticos em 3D.",
+    "fr": "Concevez et simulez des circuits pneumatiques et électropneumatiques en 3D.",
+    "de": "Pneumatische und elektropneumatische Schaltungen in 3D entwerfen und simulieren.",
+    "it": "Progetta e simula circuiti pneumatici ed elettropneumatici in 3D.",
+    "nl": "Ontwerp en simuleer pneumatische en elektropneumatische schakelingen in 3D.",
+    "pl": "Projektuj i symuluj układy pneumatyczne i elektropneumatyczne w 3D.",
+    "tr": "Pnömatik ve elektropnömatik devreleri 3D olarak tasarlayın ve simüle edin.",
+    "ru": "Проектируйте и моделируйте пневматические и электропневматические схемы в 3D.",
+    "ja": "空気圧回路と電気空気圧回路を 3D で設計し、シミュレーションします。",
+    "ko": "공압 및 전기 공압 회로를 3D로 설계하고 시뮬레이션합니다.",
+    "vi": "Thiết kế và mô phỏng mạch khí nén và điện khí nén trong 3D.",
+    "id": "Rancang dan simulasikan rangkaian pneumatik dan elektropneumatik dalam 3D."
+  },
+  "localizedDescription": {
+    "en": "Build circuits on a 3D training panel with real components, see the 2D ISO schematic draw itself and run the simulation to watch air, valves and cylinders move. Add solenoid valves and sensors and control them from a PLC programmed in ProtoCode.",
+    "es": "Construye circuitos en un panel de prácticas 3D con componentes reales, mira cómo se dibuja solo el esquema 2D ISO y ejecuta la simulación para ver moverse el aire, las válvulas y los cilindros. Añade electroválvulas y sensores y contrólalos desde un PLC programado en ProtoCode.",
+    "zh-CN": "在 3D 实训面板上用真实元件搭建回路，查看自动绘制的 2D ISO 原理图，并运行仿真观察气流、阀门和气缸的动作。添加电磁阀和传感器，并用 ProtoCode 编程的 PLC 进行控制。",
+    "zh-TW": "在 3D 實習面板上用真實元件搭建迴路，查看自動繪製的 2D ISO 迴路圖，並執行模擬觀察氣流、閥門和氣壓缸的動作。加入電磁閥和感測器，並以 ProtoCode 編寫的 PLC 進行控制。",
+    "pt-BR": "Construa circuitos em um painel didático 3D com componentes reais, veja o esquema 2D ISO se desenhar sozinho e execute a simulação para ver o ar, as válvulas e os cilindros em movimento. Adicione eletroválvulas e sensores e controle-os com um PLC programado no ProtoCode.",
+    "fr": "Construisez des circuits sur un panneau didactique 3D avec des composants réels, regardez le schéma 2D ISO se dessiner tout seul et lancez la simulation pour voir bouger l’air, les distributeurs et les vérins. Ajoutez des électrovannes et des capteurs, puis pilotez-les avec un automate programmé dans ProtoCode.",
+    "de": "Bauen Sie Schaltungen auf einer 3D-Übungswand mit realen Komponenten, sehen Sie zu, wie sich der ISO-Schaltplan in 2D von selbst zeichnet, und starten Sie die Simulation, um Luft, Ventile und Zylinder in Bewegung zu sehen. Ergänzen Sie Magnetventile und Sensoren und steuern Sie sie mit einer in ProtoCode programmierten SPS.",
+    "it": "Costruisci circuiti su un pannello didattico 3D con componenti reali, guarda lo schema 2D ISO disegnarsi da solo ed esegui la simulazione per vedere muoversi aria, valvole e cilindri. Aggiungi elettrovalvole e sensori e controllali da un PLC programmato in ProtoCode.",
+    "nl": "Bouw schakelingen op een 3D-oefenpaneel met echte componenten, zie het ISO-schema in 2D zichzelf tekenen en start de simulatie om lucht, ventielen en cilinders te zien bewegen. Voeg magneetventielen en sensoren toe en bestuur ze met een PLC die in ProtoCode is geprogrammeerd.",
+    "pl": "Buduj układy na panelu dydaktycznym 3D z rzeczywistych elementów, patrz, jak schemat 2D ISO rysuje się sam, i uruchom symulację, aby zobaczyć ruch powietrza, zaworów i siłowników. Dodaj elektrozawory i czujniki i steruj nimi z PLC zaprogramowanego w ProtoCode.",
+    "tr": "Gerçek bileşenlerle 3D eğitim panosunda devreler kurun, 2D ISO şemasının kendiliğinden çizilişini izleyin ve simülasyonu çalıştırarak havanın, valflerin ve silindirlerin hareketini görün. Solenoid valfler ve sensörler ekleyip ProtoCode’da programlanan bir PLC ile kontrol edin.",
+    "ru": "Собирайте схемы на учебном 3D-стенде из реальных компонентов, смотрите, как 2D-схема ISO рисуется сама, и запускайте моделирование, чтобы увидеть движение воздуха, клапанов и цилиндров. Добавляйте электроклапаны и датчики и управляйте ими от ПЛК, запрограммированного в ProtoCode.",
+    "ja": "3D の実習パネルに実物に即した部品で回路を組み、2D の ISO 回路図が自動で描かれる様子を確認し、シミュレーションで空気、バルブ、シリンダーの動きを見られます。電磁弁とセンサーを追加し、ProtoCode でプログラムした PLC から制御できます。",
+    "ko": "실제 부품으로 3D 실습 패널에 회로를 구성하고, 2D ISO 회로도가 자동으로 그려지는 것을 보고, 시뮬레이션을 실행해 공기, 밸브, 실린더의 움직임을 확인하세요. 솔레노이드 밸브와 센서를 추가하고 ProtoCode로 프로그래밍한 PLC로 제어할 수 있습니다.",
+    "vi": "Dựng mạch trên bảng thực hành 3D với linh kiện thật, xem sơ đồ ISO 2D tự vẽ và chạy mô phỏng để thấy khí, van và xi lanh chuyển động. Thêm van điện từ và cảm biến rồi điều khiển chúng bằng PLC lập trình trong ProtoCode.",
+    "id": "Bangun rangkaian pada panel latihan 3D dengan komponen nyata, lihat skema ISO 2D tergambar sendiri, dan jalankan simulasi untuk melihat udara, katup, dan silinder bergerak. Tambahkan katup solenoid dan sensor lalu kendalikan dari PLC yang diprogram di ProtoCode."
+  },
+  "links": {
+    "store": "https://robolacytech.itch.io/industrylab-fluid",
+    "video": "https://www.youtube.com/watch?v=TOItOyFeWQo",
+    "support": "https://robolacytech.com/contact/"
+  },
+  "detection": {
+    "windows": {
+      "innoAppId": "{2B213AFB-72A5-45B7-90B9-5A4D37088040}",
+      "executable": "Industrylab Fluid.exe"
+    },
+    "linux": {
+      "debName": "industrylab-fluid",
+      "executable": "/usr/bin/industrylab-fluid"
+    }
+  },
+  "accent": "#38D9FA",
+  "banner": "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/software/industrylab-fluid.jpg",
+  "screenshots": [
+    "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/screenshots/industrylab-fluid-1.jpg",
+    "https://raw.githubusercontent.com/RoboLacyTech/software-distribution/main/assets/screenshots/industrylab-fluid-2.jpg"
+  ],
+  "latest": "2026.1.4",
+  "releases": [
+    {
+      "version": "2026.1.4",
+      "tag": "industrylab-fluid-v2026.1.4",
+      "date": "2027-01-01",
+      "channel": "stable",
+      "notes": "https://github.com/RoboLacyTech/software-distribution/releases/tag/industrylab-fluid-v2026.1.4",
+      "packages": [
+        {
+          "platform": "windows",
+          "architecture": "x64",
+          "packageType": "exe",
+          "fileName": "industrylab-fluid-2026.1.4-windows-x64.exe",
+          "url": "https://github.com/RoboLacyTech/software-distribution/releases/download/industrylab-fluid-v2026.1.4/industrylab-fluid-2026.1.4-windows-x64.exe",
+          "size": 401413432,
+          "sha256": "1823e40ad2d8f81dc6d995bfc21843654a215da990cb2599b1a81ac1e31fc24d"
+        }
+      ]
+    }
+  ]
+}
